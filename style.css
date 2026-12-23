@@ -1,0 +1,305 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #fff8fa, #fce5ec, #f8dce7);
+    color: #9d657b;
+    font-family: 'Playfair Display', serif;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+#musicBtn {
+    background: white;
+    border: 1px solid #edc4d2;
+    color: #b87591;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.container {
+    text-align: center;
+    padding: 65px 20px 30px;
+}
+
+.small-title {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #bd8b9f;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    font-weight: 500;
+    color: #9f627c;
+}
+
+h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 48px;
+    color: #d18ba6;
+    margin-top: 10px;
+}
+
+.line {
+    width: 65px;
+    height: 1px;
+    background: #d9a9ba;
+    margin: 25px auto;
+}
+
+.intro {
+    font-size: 17px;
+    line-height: 2;
+    color: #a47a8a;
+}
+
+.gift {
+    position: relative;
+    width: 110px;
+    height: 105px;
+    margin: 55px auto 35px;
+    cursor: pointer;
+    transition: transform .4s;
+}
+
+.gift:hover {
+    transform: translateY(-8px);
+}
+
+.gift-box {
+    position: absolute;
+    bottom: 0;
+    width: 110px;
+    height: 75px;
+    background: #e9a9bf;
+    border-radius: 5px;
+    box-shadow: 0 12px 25px #d9a4b755;
+}
+
+.gift-top {
+    position: absolute;
+    z-index: 2;
+    top: 20px;
+    left: -7px;
+    width: 124px;
+    height: 22px;
+    background: #d98ca9;
+    border-radius: 5px;
+}
+
+.ribbon {
+    position: absolute;
+    left: 43px;
+    width: 24px;
+    height: 75px;
+    background: #fff0f5;
+}
+
+.open-btn {
+    border: 1px solid #dfaabd;
+    border-radius: 30px;
+    background: #fff8fa;
+    padding: 15px 35px;
+    color: #a66b82;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.open-btn:hover {
+    background: #e9b2c5;
+    color: white;
+}
+
+.letter {
+    max-width: 520px;
+    margin: 40px auto;
+    padding: 35px 25px;
+    background: #fffafb;
+    border: 1px solid #f1d5df;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px #b87e9520;
+    display: none;
+    animation: appear 1s ease;
+}
+
+.letter.show {
+    display: block;
+}
+
+.letter-content p {
+    line-height: 2;
+    margin: 18px 0;
+    color: #997383;
+    font-size: 15px;
+}
+
+.letter h2 {
+    font-size: 38px;
+}
+
+.letter h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 28px;
+    color: #ce87a2;
+    margin-top: 25px;
+}
+
+.heart {
+    font-size: 35px;
+    color: #d98ba8;
+}
+
+.footer {
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 50px;
+    color: #bb91a2;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Floating hearts and snow */
+
+body::before {
+    content: "♡  ✧  ♡  ✦  ♡  ✧";
+    position: fixed;
+    top: 15%;
+    left: 5%;
+    font-size: 24px;
+    color: #e7a8bd;
+    opacity: .5;
+    animation: floatDecor 7s ease-in-out infinite;
+    pointer-events: none;
+}
+
+body::after {
+    content: "✧  ♡  ✦  ♡  ✧";
+    position: fixed;
+    bottom: 12%;
+    right: 5%;
+    font-size: 22px;
+    color: #d995af;
+    opacity: .5;
+    animation: floatDecor 6s ease-in-out infinite reverse;
+    pointer-events: none;
+}
+
+.gift {
+    animation: giftFloat 3s ease-in-out infinite;
+}
+
+@keyframes floatDecor {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-25px);
+    }
+}
+
+@keyframes giftFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.friendship-counter {
+    margin: 35px auto;
+    padding: 22px;
+    max-width: 300px;
+    border-top: 1px solid #e9c3d0;
+    border-bottom: 1px solid #e9c3d0;
+    animation: appear 1.5s ease;
+}
+
+.friendship-counter .number {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    color: #d18ba6;
+    font-weight: 500;
+}
+
+.friendship-counter .years {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 6px;
+    color: #a66b82;
+}
+
+.friendship-counter p {
+    margin-top: 12px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 20px;
+    color: #bd8299;
+}
+
+.secret-btn {
+    margin-top: 25px;
+    padding: 13px 25px;
+    border: 1px solid #e5b5c6;
+    border-radius: 30px;
+    background: transparent;
+    color: #b87591;
+    font-family: inherit;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.secret-btn:hover {
+    background: #f6dce6;
+}
+
+.secret-message {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #fff3f7;
+    border-radius: 12px;
+    animation: appear 1s ease;
+}
+
+.secret-message.show {
+    display: block;
+}
+
+.secret-message p {
+    line-height: 2;
+    margin: 15px 0;
+}
+
+.secret-message span {
+    font-family: 'Dancing Script', cursive;
+    color: #ce87a2;
+}
